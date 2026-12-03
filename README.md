@@ -212,23 +212,3 @@ KLUE-YNAT-News-Classification/
 `vocab.json`은 노트북 실행 후 `news_project/vocab/vocab.json`에
 생성됩니다. 제출 시 별도 `vocab.json`을 저장소 최상위에 둘 경우 실제
 위치를 이 문서와 일치시켜 주세요.
-
-## 9. GitHub 업로드 시 유의사항
-
-- 원본 데이터 전체와 `news_project/data/`는 업로드하지 않습니다.
-- `final_model.joblib` 등 대용량 모델 파일은 업로드하지 않습니다.
-- `.venv/`, `__pycache__/`, `.ipynb_checkpoints/`, 캐시 파일은
-  제외합니다.
-- `requirements.txt`, `config.py`, 노트북, `vocab.json`, 결과 CSV는 과제
-  제출 기준에 맞춰 포함합니다.
-- 비공개 저장소라면 담당 교수님에게 열람 권한을 부여합니다.
-
-## 10. 재현성 및 분석 시 주의사항
-
-- 데이터 분할과 Logistic Regression에 `random_state=42`를 사용합니다.
-- 모델 설정 선택은 Validation 결과를 기준으로 하고, 최종 Test 결과를
-  확인한 뒤 설정을 다시 조정하지 않습니다.
-- `error_analysis_10.csv`의 원인 설명은 추출된 각 뉴스 제목, 실제
-  레이블, 예측 레이블을 직접 대조해 검토한 후 제출하세요.
-- 새로운 뉴스 제목 5개의 예측 분야는 노트북의 `new_predictions_H.csv`
-  실행 결과를 기준으로 보고서와 README에 반영하세요.
