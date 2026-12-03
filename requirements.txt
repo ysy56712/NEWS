@@ -1,0 +1,10 @@
+# KLUE YNAT 뉴스 제목 분야 분류 프로젝트
+# 아래 버전은 Colab에서 확인한 버전이며, datasets와 scipy는 실제 실행 환경에서 버전을 확인한 뒤 고정하는 것을 권장합니다.
+
+datasets
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+matplotlib==3.10.0
+joblib==1.6.0
+scipy
